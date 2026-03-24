@@ -1,0 +1,51 @@
+{
+    "site_name": "example_site",
+    "display_name": "예시 사이트 (비활성화)",
+    "enabled": false,
+    "base_url": "https://example.com",
+
+    "targets": [
+        {
+            "name": "category_a",
+            "display_name": "카테고리 A",
+            "url": "https://example.com/category-a"
+        },
+        {
+            "name": "category_b",
+            "display_name": "카테고리 B",
+            "url": "https://example.com/category-b"
+        }
+    ],
+
+    "index_page": {
+        "max_items": 10,
+        "selectors": {
+            "items":   "ul.list > li",
+            "title":   "h2.title a",
+            "link":    "h2.title a",
+            "summary": "p.desc",
+            "date":    "span.date"
+        },
+        "wait_for": "ul.list"
+    },
+
+    "detail_page": {
+        "selectors": {
+            "content": "div.body",
+            "author":  "span.author"
+        },
+        "wait_for": "div.body"
+    },
+
+    "parsing": {
+        "date_formats": ["%Y.%m.%d", "%Y-%m-%d %H:%M:%S"],
+        "id_extraction": "regex:id=(\\d+)",
+        "id_prefix": "example_site"
+    },
+
+    "timing": {
+        "page_load_delay": 2,
+        "between_items_delay": 2.0,
+        "wait_timeout": 15
+    }
+}

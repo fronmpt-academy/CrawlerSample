@@ -1,0 +1,12 @@
+data/
+logs/
+.env
+**/.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+.idea/
+.claude/settings.local.json
